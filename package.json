@@ -1,0 +1,52 @@
+{
+  "name": "bumbaioo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "lint:fix": "next lint --fix",
+    "format:write": "prettier --write .",
+    "test": "vitest",
+    "test:ui": "playwright test",
+    "test:ui:headed": "playwright test --headed"
+  },
+  "dependencies": {
+    "next": "15.1.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "zustand": "5.0.3",
+    "zod": "3.24.1",
+    "@supabase/supabase-js": "2.48.1",
+    "@supabase/ssr": "0.7.0",
+    "@hookform/resolvers": "3.9.1",
+    "react-hook-form": "7.54.2",
+    "framer-motion": "11.18.2",
+    "clsx": "2.1.1",
+    "tailwind-merge": "2.6.0",
+    "lucide-react": "0.469.0",
+    "recharts": "2.15.0",
+    "mysql2": "3.11.5"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2",
+    "@types/node": "22.10.6",
+    "@types/react": "19.0.6",
+    "@types/react-dom": "19.0.2",
+    "tailwindcss": "4.1.4",
+    "@tailwindcss/postcss": "4.1.4",
+    "postcss": "8.4.49",
+    "eslint": "9.18.0",
+    "eslint-config-next": "15.1.6",
+    "prettier": "3.4.2",
+    "vitest": "2.1.8",
+    "@vitejs/plugin-react": "4.3.4",
+    "@testing-library/react": "16.1.0",
+    "jsdom": "25.0.1",
+    "@playwright/test": "1.49.1"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
